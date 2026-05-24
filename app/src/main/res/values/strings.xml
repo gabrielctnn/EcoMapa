@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EcoMapa</string>
+    <string name="logo_ecomapa">LOGO ECOMAPA</string>
+    <string name="buscar_ponto_de_coleta">Buscar ponto de coleta...</string>
+    <string name="valorDica">Buscar Ponto de Coleta</string>
+    <string name="nivelUser">Nível 2 - Economizador Nato</string>
+</resources>
